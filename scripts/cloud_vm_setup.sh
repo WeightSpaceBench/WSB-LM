@@ -24,7 +24,7 @@ uv sync --dev
 PYTHON_BIN="$ROOT_DIR/.venv/bin/python"
 
 echo "[3/4] Checking subscription agent CLIs ($0 API billing when signed in)..."
-for cli in claude codex agy; do
+for cli in claude codex; do
   if command -v "$cli" >/dev/null 2>&1; then
     echo "  found CLI: $cli ($(command -v "$cli"))"
   else
